@@ -1,0 +1,6 @@
+{
+  "name": "Khasyaya Collection",
+  "description": "Website e-commerce premium Khasyaya Collection - Brand fashion wanita muslimah modern yang menghadirkan gamis, dress, tunik, hijab, set outfit, dan aksesoris berkualitas tinggi, elegan, dan syar'i.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
